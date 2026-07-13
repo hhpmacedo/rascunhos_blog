@@ -1,7 +1,3 @@
-# CLAUDE.md
-
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
 ## Project Overview
 
 This repository is Hugo's blog at https://rascunhos.blog — an **Astro** static site with a **Keystatic** CMS, deployed on **Vercel**.
