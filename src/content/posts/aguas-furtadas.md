@@ -10,9 +10,7 @@ Vendeu tudo. Não era pouco. Era demais.
 
 Comprou umas águas furtadas.
 
-Uma dívisao, um sofá, uma cama, uma secretária, uma kitchnete. Tudo junto numa divisão. Receita para o descalabro ou a forma de manter tudo as claras e arrumado. Tudo às claras e à
-
-mão, sem hipótese de esconder nada.
+Uma dívisao, um sofá, uma cama, uma secretária, uma kitchnete. Tudo junto. Receita para o descalabro ou a forma de manter tudo às claras, à mão e, assim esperava, arrumado.
 
 Aí passaria o resto dos seus dias.
 
@@ -20,6 +18,6 @@ A escrever. A sobreviver.
 
 Escreveu as vidas que nunca viveu. Viveu finalmente as vidas imaginadas, escrevendo-as.
 
-Sem pudor. Sem amarras. Sem ninguém que as lesse e julgasse.
+Sem pudor. Sem amarras. Sem ninguém que as lesse ou julgasse.
 
 um dia escreveu a sua morte.
