@@ -1,6 +1,7 @@
 ---
 title: se é para dizer mal
 pubDate: 2026-12-31
+excerpt: então diz mal…
 draft: false
 ---
 então diz mal…
